@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sohagpur Village | Betul District, Madhya Pradesh</title>
+    <meta name="description" content="Official information portal for Sohagpur village in Betul Tehsil, Betul District, Madhya Pradesh, India. Population, demographics, amenities, and local information.">
+    
+    <style>
+        :root {
+            --primary: #2e7d32;
+            --primary-dark: #1b5e20;
+            --secondary: #ff8f00;
+            --text: #333;
+            --text-light: #666;
+            --bg: #f5f5f5;
+            --white: #fff;
+            --shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--bg);
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: var(--white);
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .logo p {
+            font-size: 0.85rem;
+            opacity: 0.9;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background 0.3s;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                        linear-gradient(135deg, #4caf50 0%, #81c784 100%);
+            color: var(--white);
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            opacity: 0.95;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat .number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            display: block;
+        }
+
+        .hero-stat .label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+        section h2 {
+            color: var(--primary);
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid var(--secondary);
+            display: inline-block;
+        }
+
+        section h3 {
+            color: var(--primary-dark);
+            font-size: 1.25rem;
+            margin: 1.5rem 0 1rem;
+        }
+
+        /* Info Grid */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .info-card {
+            background: var(--bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+        }
+
+        .info-card h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .info-card p {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .info-card .detail {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin-top: 0.25rem;
+            font-weight: normal;
+        }
+
+        /* Tables */
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+
+        th, td {
+            padding: 0.75rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        th {
+            background: var(--primary);
+            color: var(--white);
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background: #f9f9f9;
+        }
+
+        tr:nth-child(even) {
+            background: #fafafa;
+        }
+
+        tr:nth-child(even):hover {
+            background: #f5f5f5;
+        }
+
+        /* Weather Widget */
+        .weather-widget {
+            background: linear-gradient(135deg, #42a5f5 0%, #1e88e5 100%);
+            color: var(--white);
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+        }
+
+        .weather-current {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .weather-temp {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+
+        .weather-details {
+            flex: 1;
+        }
+
+        .weather-forecast {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .forecast-day {
+            text-align: center;
+            padding: 0.75rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: 8px;
+        }
+
+        /* Lists */
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            list-style: none;
+        }
+
+        .feature-list li {
+            padding: 1rem;
+            background: var(--bg);
+            border-radius: 8px;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+        }
+
+        .feature-list .icon {
+            width: 24px;
+            height: 24px;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 0.8rem;
+        }
+
+        /* Places Grid */
+        .places-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .place-card {
+            background: var(--bg);
+            border-radius: 8px;
+            padding: 1.5rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .place-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .place-card h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .place-card .distance {
+            color: var(--secondary);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .place-card p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Contact & Map */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .map-placeholder {
+            background: #e0e0e0;
+            height: 300px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .map-placeholder a {
+            background: var(--primary);
+            color: var(--white);
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .map-placeholder a:hover {
+            background: var(--primary-dark);
+        }
+
+        /* Tags */
+        .tag {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--white);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin: 0.25rem;
+        }
+
+        .tag.secondary {
+            background: var(--secondary);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            color: var(--white);
+            padding: 3rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--white);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            margin-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            nav ul {
+                justify-content: center;
+            }
+
+            .hero h2 {
+                font-size: 1.75rem;
+            }
+
+            .hero-stats {
+                gap: 1.5rem;
+            }
+
+            .hero-stat .number {
+                font-size: 2rem;
+            }
+
+            section {
+                padding: 1.5rem;
+            }
+
+            .weather-current {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        /* Utility */
+        .text-center { text-align: center; }
+        .mt-2 { margin-top: 2rem; }
+        .mb-1 { margin-bottom: 1rem; }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">🏘️</div>
+                <div>
+                    <h1>Sohagpur</h1>
+                    <p>सोहागपुर • Betul, Madhya Pradesh</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#demographics">Demographics</a></li>
+                    <li><a href="#amenities">Amenities</a></li>
+                    <li><a href="#places">Places</a></li>
+                    <li><a href="#transport">Transport</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Welcome to Sohagpur Village</h2>
+        <p>A serene village in Betul Tehsil, Betul District, Madhya Pradesh, nestled in the Narmadapuram Division. Discover the rich heritage and natural beauty of rural Central India.</p>
+        
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <span class="number">2,472</span>
+                <span class="label">Population</span>
+            </div>
+            <div class="hero-stat">
+                <span class="number">565</span>
+                <span class="label">Households</span>
+            </div>
+            <div class="hero-stat">
+                <span class="number">65.5%</span>
+                <span class="label">Literacy Rate</span>
+            </div>
+            <div class="hero-stat">
+                <span class="number">644m</span>
+                <span class="label">Elevation</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Sohagpur</h2>
+            
+            <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">
+                Sohagpur is a village in Betul Tehsil of Betul District, Madhya Pradesh, India. It belongs to the Narmadapuram Division and functions as a Gram Panchayat. The village covers a geographical area of <strong>1,093.93 hectares</strong> and is situated at an elevation of 644 meters above sea level.
+            </p>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>📍 Location</h4>
+                    <p>Betul Tehsil, Betul District</p>
+                    <p class="detail">Narmadapuram Division, Madhya Pradesh</p>
+                </div>
+                <div class="info-card">
+                    <h4>🗺️ Coordinates</h4>
+                    <p>21.9039°N, 77.9034°E</p>
+                    <p class="detail">Latitude: 21.903873 | Longitude: 77.903445</p>
+                </div>
+                <div class="info-card">
+                    <h4>📮 PIN Code</h4>
+                    <p>460004</p>
+                    <p class="detail">Post Office: Betul Bazaar</p>
+                </div>
+                <div class="info-card">
+                    <h4>📞 STD Code</h4>
+                    <p>07141</p>
+                    <p class="detail">Telephone area code</p>
+                </div>
+                <div class="info-card">
+                    <h4>🏔️ Elevation</h4>
+                    <p>644 meters</p>
+                    <p class="detail">Above sea level</p>
+                </div>
+                <div class="info-card">
+                    <h4>📐 Area</h4>
+                    <p>1,093.93 hectares</p>
+                    <p class="detail">Total geographical area</p>
+                </div>
+                <div class="info-card">
+                    <h4>🗣️ Language</h4>
+                    <p>Hindi</p>
+                    <p class="detail">Local language spoken</p>
+                </div>
+                <div class="info-card">
+                    <h4>🏛️ Administration</h4>
+                    <p>Gram Panchayat</p>
+                    <p class="detail">Self-governing village body</p>
+                </div>
+            </div>
+
+            <h3>Distance from Major Locations</h3>
+            <ul class="feature-list">
+                <li>
+                    <span class="icon">→</span>
+                    <div>
+                        <strong>11 km</strong> from District Headquarters (Betul)
+                    </div>
+                </li>
+                <li>
+                    <span class="icon">→</span>
+                    <div>
+                        <strong>9 km</strong> from Betul city center
+                    </div>
+                </li>
+                <li>
+                    <span class="icon">→</span>
+                    <div>
+                        <strong>192 km</strong> from State Capital (Bhopal)
+                    </div>
+                </li>
+                <li>
+                    <span class="icon">→</span>
+                    <div>
+                        <strong>17 km</strong> approximate road distance to Betul
+                    </div>
+                </li>
+            </ul>
+
+            <h3>Political Representation</h3>
+            <div class="info-grid" style="margin-top: 1rem;">
+                <div class="info-card">
+                    <h4>🏛️ Assembly Constituency</h4>
+                    <p>Betul</p>
+                    <p class="detail">MLA: Hemant Vijay Khandelwal</p>
+                </div>
+                <div class="info-card">
+                    <h4>🏛️ Parliamentary Constituency</h4>
+                    <p>Betul</p>
+                    <p class="detail">MP: Durga Das (D.D.) Uikey</p>
+                </div>
+                <div class="info-card">
+                    <h4>🗳️ Political Parties</h4>
+                    <p>Major Parties</p>
+                    <p class="detail">BJP, INC active in the area</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Weather Section -->
+        <section id="weather">
+            <h2>Weather & Climate</h2>
+            
+            <div class="weather-widget">
+                <div class="weather-current">
+                    <div class="weather-temp">28.5°C</div>
+                    <div class="weather-details">
+                        <h3 style="color: white; margin: 0;">Current Weather</h3>
+                        <p>Clear sky</p>
+                        <p>Humidity: 13% | Wind: 2.14 m/s towards N</p>
+                        <p style="opacity: 0.8; font-size: 0.85rem;">Station: Betul Bazaar</p>
+                    </div>
+                </div>
+                
+                <div class="weather-forecast">
+                    <div class="forecast-day">
+                        <strong>Tomorrow</strong>
+                        <p>24°C - 36°C</p>
+                        <p style="font-size: 0.85rem;">Clear sky</p>
+                    </div>
+                    <div class="forecast-day">
+                        <strong>Day 2</strong>
+                        <p>23°C - 35°C</p>
+                        <p style="font-size: 0.85rem;">Scattered clouds</p>
+                    </div>
+                    <div class="forecast-day">
+                        <strong>Day 3</strong>
+                        <p>22°C - 34°C</p>
+                        <p style="font-size: 0.85rem;">Clear sky</p>
+                    </div>
+                    <div class="forecast-day">
+                        <strong>Day 4</strong>
+                        <p>22°C - 36°C</p>
+                        <p style="font-size: 0.85rem;">Few clouds</p>
+                    </div>
+                    <div class="forecast-day">
+                        <strong>Day 5</strong>
+                        <p>22°C - 35°C</p>
+                        <p style="font-size: 0.85rem;">Light rain possible</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Demographics Section -->
+        <section id="demographics">
+            <h2>Demographics & Population</h2>
+            <p class="mb-1">Census data from 2011 showing detailed population statistics for Sohagpur village.</p>
+            
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Parameter</th>
+                            <th>Total</th>
+                            <th>Male</th>
+                            <th>Female</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Total Population</strong></td>
+                            <td><strong>2,472</strong></td>
+                            <td>1,292 (52.3%)</td>
+                            <td>1,180 (47.7%)</td>
+                        </tr>
+                        <tr>
+                            <td>Child Population (0-6 years)</td>
+                            <td>289</td>
+                            <td>159 (55%)</td>
+                            <td>130 (45%)</td>
+                        </tr>
+                        <tr>
+                            <td>Literate Population</td>
+                            <td>1,618 (65.5%)</td>
+                            <td>918 (71.05%)</td>
+                            <td>700 (59.32%)</td>
+                        </tr>
+                        <tr>
+                            <td>Illiterate Population</td>
+                            <td>854</td>
+                            <td>374</td>
+                            <td>480</td>
+                        </tr>
+                        <tr>
+                            <td>Scheduled Castes (SC)</td>
+                            <td>248 (10.0%)</td>
+                            <td>129</td>
+                            <td>119</td>
+                        </tr>
+                        <tr>
+                            <td>Scheduled Tribes (ST)</td>
+                            <td>477 (19.3%)</td>
+                            <td>263</td>
+                            <td>214</td>
+                        </tr>
+                        <tr>
+                            <td>Working Population</td>
+                            <td colspan="3">48.6% of total population</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Key Statistics</h3>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>🏠 Total Households</h4>
+                    <p>565</p>
+                    <p class="detail">Average household size: 4.4 persons</p>
+                </div>
+                <div class="info-card">
+                    <h4>📊 Sex Ratio</h4>
+                    <p>913 females per 1000 males</p>
+                    <p class="detail">Based on total population</p>
+                </div>
+                <div class="info-card">
+                    <h4>📚 Literacy Rate</h4>
+                    <p>65.5%</p>
+                    <p class="detail">Male: 71.05% | Female: 59.32%</p>
+                </div>
+                <div class="info-card">
+                    <h4>👶 Child Sex Ratio</h4>
+                    <p>818 girls per 1000 boys</p>
+                    <p class="detail">In 0-6 age group</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Amenities Section -->
+        <section id="amenities">
+            <h2>Amenities & Infrastructure</h2>
+
+            <h3>Healthcare Facilities</h3>
+            <div class="places-grid">
+                <div class="place-card">
+                    <h4>🏥 SHC Sohagpur</h4>
+                    <p>Sub Health Center, Sohagpur</p>
+                    <p>Near Anganwadi Center</p>
+                </div>
+                <div class="place-card">
+                    <h4>🏥 SHC Milanpur</h4>
+                    <p>Sub Health Center, Milanpur</p>
+                    <p>Opposite Arogya Kendra (3 km)</p>
+                </div>
+                <div class="place-card">
+                    <h4>🏥 SHC Malkapur</h4>
+                    <p>Sub Health Center, Malkapur</p>
+                    <p>Near Anganwadi Center (4 km)</p>
+                </div>
+            </div>
+
+            <h3>Educational Institutions</h3>
+            <div class="places-grid">
+                <div class="place-card">
+                    <h4>🏫 MS Sohagpur</h4>
+                    <p class="distance">In Village</p>
+                    <p>Middle School, Sohagpur, Betul - PIN 460004</p>
+                </div>
+                <div class="place-card">
+                    <h4>🎓 Jayawanti Haxar Govt. College</h4>
+                    <p class="distance">Near Betul</p>
+                    <p>Government college for higher education</p>
+                </div>
+                <div class="place-card">
+                    <h4>🏥 Om Ayurveda Medical College</h4>
+                    <p class="distance">Betul</p>
+                    <p>Ayurveda medical education</p>
+                </div>
+            </div>
+
+            <h3>Banking & ATMs (Nearby)</h3>
+            <div class="places-grid">
+                <div class="place-card">
+                    <h4>🏧 HDFC Bank ATM</h4>
+                    <p class="distance">8.5 km</p>
+                    <p>Babu Chowk, Jawahar Ward, Betul Ganj</p>
+                </div>
+                <div class="place-card">
+                    <h4>🏧 State Bank of India ATM</h4>
+                    <p class="distance">8.5 km</p>
+                    <p>Khanjanpur, Hamlapur</p>
+                </div>
+                <div class="place-card">
+                    <h4>🏧 Central Bank ATM</h4>
+                    <p class="distance">8.9 km</p>
+                    <p>Ganj, Betul</p>
+                </div>
+            </div>
+
+            <h3>Petrol Pumps</h3>
+            <div class="places-grid">
+                <div class="place-card">
+                    <h4>⛽ Highway Glory Express</h4>
+                    <p class="distance">4.2 km</p>
+                    <p>Milanpur</p>
+                </div>
+                <div class="place-card">
+                    <h4>⛽ Sai Sales & Service</h4>
+                    <p class="distance">6.4 km</p>
+                    <p>Sommaripeth</p>
+                </div>
+                <div class="place-card">
+                    <h4>⛽ Shri Hari Jedhe Petrol Pump</h4>
+                    <p class="distance">6.5 km</p>
+                    <p>Khedla</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Religious Places Section -->
+        <section id="places">
+            <h2>Religious & Cultural Places</h2>
+
+            <h3>Temples</h3>
+            <div class="places-grid">
+                <div class="place-card">
+                    <h4>🛕 Mata Mandir Sohagpur</h4>
+                    <p class="distance">0.3 km</p>
+                    <p>Local deity temple within the village</p>
+                </div>
+                <div class="place-card">
+                    <h4>🛕 Balajipuram Bhakt Niwas</h4>
+                    <p class="distance">2.1 km</p>
+                    <p>State Highway 26, Betul Bazar</p>
+                </div>
+                <div class="place-card">
+                    <h4>🛕 Hanuman Mandir Bundala</h4>
+                    <p class="distance">2.4 km</p>
+                    <p>Bundala village</p>
+                </div>
+                <div class="place-card">
+                    <h4>🛕 Ganesh Temple Bundala</h4>
+                    <p class="distance">2.4 km</p>
+                    <p>Bundala village</p>
+                </div>
+            </div>
+
+            <h3>Other Religious Sites</h3>
+            <div class="places-grid">
+                <div class="place-card">
+                    <h4>🕌 Ghazi Shah Dulha Dargah</h4>
+                    <p class="distance">6.6 km</p>
+                    <p>Umari Jagir</p>
+                </div>
+                <div class="place-card">
+                    <h4>🙏 SKRM Rajinder Ashram</h4>
+                    <p class="distance">3.3 km</p>
+                    <p>Sawan Kirpal Ruhani Mission, Sanpna</p>
+                </div>
+            </div>
+
+            <h3>Nearby Rivers</h3>
+            <div style="margin-top: 1rem;">
+                <span class="tag">🌊 Machna River</span>
+                <span class="tag">🌊 Balki River</span>
+            </div>
+        </section>
+
+        <!-- Transport Section -->
+        <section id="transport">
+            <h2>Transport & Connectivity</h2>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>🚌 Public Bus Service</h4>
+                    <p>Available</p>
+                    <p class="detail">Within the village</p>
+                </div>
+                <div class="info-card">
+                    <h4>🚐 Private Bus Service</h4>
+                    <p>Available</p>
+                    <p class="detail">Within 5-10 km distance</p>
+                </div>
+                <div class="info-card">
+                    <h4>🚂 Railway Station</h4>
+                    <p>Malkapur Road / Barsali</p>
+                    <p class="detail">Within 5-10 km distance</p>
+                </div>
+                <div class="info-card">
+                    <h4>✈️ Nearest Airport</h4>
+                    <p>Dr. Babasaheb Ambedkar International</p>
+                    <p class="detail">Nagpur</p>
+                </div>
+            </div>
+
+            <h3>Road Connectivity</h3>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>🛣️ National Highway</h4>
+                    <p>NH-46</p>
+                    <p class="detail">Reachable from Sohagpur</p>
+                </div>
+                <div class="info-card">
+                    <h4>⏱️ Travel Time to Betul</h4>
+                    <p>30-60 minutes</p>
+                    <p class="detail">Approximately 17 km by road</p>
+                </div>
+            </div>
+
+            <h3>Bus Stops (Nearby)</h3>
+            <div class="places-grid">
+                <div class="place-card">
+                    <h4>🚏 Kantishiva Chowk</h4>
+                    <p class="distance">9.3 km</p>
+                    <p>Housing Board Colony, Ganj, Betul</p>
+                </div>
+                <div class="place-card">
+                    <h4>🚏 Ganesh Mandir Chowk</h4>
+                    <p class="distance">10.1 km</p>
+                    <p>Kothi Bazar, Betul</p>
+                </div>
+                <div class="place-card">
+                    <h4>🚏 Vishnu Singh Gonda Bus Stand</h4>
+                    <p class="distance">10.4 km</p>
+                    <p>SH 19B, Rojhada, Betul</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nearby Villages Section -->
+        <section id="nearby">
+            <h2>Nearby Villages</h2>
+            <p class="mb-1">Villages surrounding Sohagpur that form part of its local community network.</p>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>🏘️ Arul</h4>
+                    <p class="distance">3 km</p>
+                </div>
+                <div class="info-card">
+                    <h4>🏘️ Malkapur</h4>
+                    <p class="distance">4 km</p>
+                </div>
+                <div class="info-card">
+                    <h4>🏘️ Saikhandara</h4>
+                    <p class="distance">5 km</p>
+                </div>
+                <div class="info-card">
+                    <h4>🏘️ Khandara</h4>
+                    <p class="distance">5 km</p>
+                </div>
+                <div class="info-card">
+                    <h4>🏘️ Khedli</h4>
+                    <p class="distance">6 km</p>
+                </div>
+                <div class="info-card">
+                    <h4>🏘️ Bundala</h4>
+                    <p class="distance">Nearby</p>
+                </div>
+                <div class="info-card">
+                    <h4>🏘️ Milanpur</h4>
+                    <p class="distance">Nearby</p>
+                </div>
+                <div class="info-card">
+                    <h4>🏘️ Ankawadi</h4>
+                    <p class="distance">Nearby</p>
+                </div>
+            </div>
+
+            <h3 class="mt-2">Surrounding Tehsils</h3>
+            <ul class="feature-list">
+                <li>
+                    <span class="icon">N</span>
+                    <div><strong>Ghoradongri Tehsil</strong> - towards North</div>
+                </li>
+                <li>
+                    <span class="icon">E</span>
+                    <div><strong>Amla Tehsil</strong> - towards East</div>
+                </li>
+                <li>
+                    <span class="icon">E</span>
+                    <div><strong>Multai Tehsil</strong> - towards East</div>
+                </li>
+                <li>
+                    <span class="icon">S</span>
+                    <div><strong>Athner Tehsil</strong> - towards South</div>
+                </li>
+            </ul>
+
+            <h3>Nearby Cities</h3>
+            <div style="margin-top: 1rem;">
+                <span class="tag secondary">Betul</span>
+                <span class="tag secondary">Sarni</span>
+                <span class="tag secondary">Multai</span>
+                <span class="tag secondary">Shendurjana</span>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Location & Contact</h2>
+
+            <div class="contact-grid">
+                <div>
+                    <h3>Administrative Information</h3>
+                    <table style="margin-top: 1rem;">
+                        <tr>
+                            <td><strong>Village Name</strong></td>
+                            <td>Sohagpur (सोहागपुर)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tehsil</strong></td>
+                            <td>Betul</td>
+                        </tr>
+                        <tr>
+                            <td><strong>District</strong></td>
+                            <td>Betul</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Division</strong></td>
+                            <td>Narmadapuram</td>
+                        </tr>
+                        <tr>
+                            <td><strong>State</strong></td>
+                            <td>Madhya Pradesh</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Country</strong></td>
+                            <td>India</td>
+                        </tr>
+                        <tr>
+                            <td><strong>PIN Code</strong></td>
+                            <td>460004</td>
+                        </tr>
+                        <tr>
+                            <td><strong>STD Code</strong></td>
+                            <td>07141</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Village Code</strong></td>
+                            <td>485661 (Census 2011)</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div>
+                    <h3>View on Map</h3>
+                    <div class="map-placeholder">
+                        <p>📍 Sohagpur, Betul, MP</p>
+                        <p style="color: #666;">21.9039°N, 77.9034°E</p>
+                        <a href="[google.com](https://www.google.com/maps/place/Sohagpur+Betul+Madhya+Pradesh/@21.903873,77.903445,15z)" target="_blank" rel="noopener noreferrer">
+                            Open in Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <div style="margin-top: 1rem;">
+                <h3>Where is Sohagpur located?</h3>
+                <p>Sohagpur village is located in Betul Tehsil, Betul District, Madhya Pradesh, India, within the Narmadapuram Division.</p>
+
+                <h3>What is the population of Sohagpur?</h3>
+                <p>According to Census 2011, Sohagpur has a total population of 2,472, including 1,292 males and 1,180 females across 565 households.</p>
+
+                <h3>What is the PIN code of Sohagpur?</h3>
+                <p>The PIN code of Sohagpur is 460004, with the post office being Betul Bazaar.</p>
+
+                <h3>What is the literacy rate in Sohagpur?</h3>
+                <p>The literacy rate of Sohagpur is 65.45%. Male literacy is 71.05% and female literacy is 59.32%.</p>
+
+                <h3>How far is Sohagpur from Betul?</h3>
+                <p>Sohagpur is approximately 11 km east from District headquarters Betul, with road distance of about 17 km and travel time of 30-60 minutes.</p>
+
+                <h3>What is the nearest railway station?</h3>
+                <p>Malkapur Road Railway Station and Barsali Railway Station are the nearest railway stations, located within 5-10 km distance.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sohagpur Village</h3>
+                <p>A village in Betul Tehsil, Betul District, Madhya Pradesh, India.</p>
+                <p style="margin-top: 1rem;">
+                    <strong>PIN:</strong> 460004<br>
+                    <strong>STD:</strong> 07141
+                </p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">About Village</a></li>
+                    <li><a href="#demographics">Demographics</a></li>
+                    <li><a href="#amenities">Amenities</a></li>
+                    <li><a href="#transport">Transport</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Administration</h3>
+                <ul>
+                    <li>Gram Panchayat: Sohagpur</li>
+                    <li>Tehsil: Betul</li>
+                    <li>District: Betul</li>
+                    <li>Division: Narmadapuram</li>
+                    <li>State: Madhya Pradesh</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Data Sources</h3>
+                <ul>
+                    <li><a href="[villageinfo.in](https://villageinfo.in)" target="_blank">VillageInfo.in</a></li>
+                    <li><a href="[census2011.co.in](https://www.census2011.co.in)" target="_blank">Census 2011</a></li>
+                    <li><a href="[onefivenine.com](https://www.onefivenine.com)" target="_blank">OneFiveNine.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Sohagpur Village Information Portal. Data based on Census 2011 and public records.</p>
+            <p style="margin-top: 0.5rem;">This is an informational website. For official information, please contact local authorities.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
